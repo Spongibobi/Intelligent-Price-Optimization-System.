@@ -1,1 +1,1 @@
-# Intelligent-Price-Optimization-System.
+# Intelligent-Price-Optimization-Systems
